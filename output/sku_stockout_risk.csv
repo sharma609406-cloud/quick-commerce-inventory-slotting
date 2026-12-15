@@ -1,0 +1,6 @@
+sku_category,store_sku_pairs,at_risk_pairs,stockout_risk_pct,total_margin_at_risk_inr
+Personal Care,15,7,46.67,30225.6
+Staples,15,9,60.0,23578.6
+Fresh Produce,15,6,40.0,20215.2
+Snacks & Beverages,15,8,53.33,19342.4
+Dairy & Eggs,15,6,40.0,13820.4

@@ -1,0 +1,76 @@
+dark_store_id,sku_category,avg_daily_demand_units,lead_time_days,current_stock_units,recommended_safety_stock,unit_margin_inr,stockout_risk_flag,projected_lost_margin_inr
+DARK-10,Dairy & Eggs,155.0,2.04,364.2,396.0,18,1,572.4
+DARK-10,Fresh Produce,102.6,0.96,269.0,123.6,24,0,0.0
+DARK-10,Snacks & Beverages,86.7,1.98,219.4,214.1,22,0,0.0
+DARK-10,Personal Care,164.6,1.72,301.5,354.5,48,1,2544.0
+DARK-10,Staples,92.8,1.42,188.4,164.8,31,0,0.0
+DARK-11,Dairy & Eggs,117.6,2.41,166.6,354.7,18,1,3385.8
+DARK-11,Fresh Produce,46.1,2.04,114.1,117.5,24,1,81.6
+DARK-11,Snacks & Beverages,174.2,2.4,427.1,523.8,22,1,2125.2
+DARK-11,Personal Care,78.6,2.44,138.9,239.5,48,1,4833.6
+DARK-11,Staples,160.3,1.76,343.9,352.2,31,1,257.3
+DARK-12,Dairy & Eggs,42.0,0.97,80.3,50.7,18,0,0.0
+DARK-12,Fresh Produce,43.9,2.13,129.2,116.9,24,0,0.0
+DARK-12,Snacks & Beverages,130.9,1.53,349.0,249.8,22,0,0.0
+DARK-12,Personal Care,62.4,1.27,157.0,99.4,48,0,0.0
+DARK-12,Staples,110.5,1.75,197.3,242.1,31,1,1388.8
+DARK-13,Dairy & Eggs,134.7,1.5,314.7,252.7,18,0,0.0
+DARK-13,Fresh Produce,184.5,1.1,404.3,253.2,24,0,0.0
+DARK-13,Snacks & Beverages,144.4,2.32,205.2,418.9,22,1,4701.4
+DARK-13,Personal Care,86.7,2.33,108.0,252.8,48,1,6945.6
+DARK-13,Staples,123.3,1.89,87.9,291.5,31,1,6314.7
+DARK-14,Dairy & Eggs,116.8,2.33,296.3,339.4,18,1,777.6
+DARK-14,Fresh Produce,138.0,1.84,382.8,317.7,24,0,0.0
+DARK-14,Snacks & Beverages,81.8,2.17,181.3,222.3,22,1,902.0
+DARK-14,Personal Care,97.6,2.34,138.8,284.9,48,1,7012.8
+DARK-14,Staples,111.3,2.14,274.2,297.6,31,1,725.4
+DARK-15,Dairy & Eggs,46.7,0.81,45.9,47.3,18,1,27.0
+DARK-15,Fresh Produce,182.4,0.8,347.1,182.9,24,0,0.0
+DARK-15,Snacks & Beverages,183.2,2.33,467.4,534.1,22,1,1467.4
+DARK-15,Personal Care,88.8,1.87,176.1,207.6,48,1,1516.8
+DARK-15,Staples,122.9,1.05,267.0,161.1,31,0,0.0
+DARK-16,Dairy & Eggs,45.7,2.25,163.2,128.2,18,0,0.0
+DARK-16,Fresh Produce,64.3,1.73,134.2,138.8,24,1,110.4
+DARK-16,Snacks & Beverages,143.0,1.97,339.1,351.5,22,1,272.8
+DARK-16,Personal Care,124.6,2.06,304.1,320.6,48,1,792.0
+DARK-16,Staples,49.7,2.31,121.7,143.7,31,1,685.1
+DARK-17,Dairy & Eggs,95.9,1.53,186.9,182.8,18,0,0.0
+DARK-17,Fresh Produce,151.9,1.65,201.3,313.0,24,1,2680.8
+DARK-17,Snacks & Beverages,153.7,1.09,360.6,210.4,22,0,0.0
+DARK-17,Personal Care,102.2,1.68,77.5,214.6,48,1,6580.8
+DARK-17,Staples,172.0,1.53,414.1,329.6,31,0,0.0
+DARK-18,Dairy & Eggs,161.7,1.77,437.1,358.0,18,0,0.0
+DARK-18,Fresh Produce,42.9,1.51,115.4,80.7,24,0,0.0
+DARK-18,Snacks & Beverages,137.3,1.49,286.2,256.2,22,0,0.0
+DARK-18,Personal Care,108.0,0.87,219.0,118.1,48,0,0.0
+DARK-18,Staples,88.1,0.88,191.7,97.1,31,0,0.0
+DARK-19,Dairy & Eggs,112.1,1.05,178.5,147.8,18,0,0.0
+DARK-19,Fresh Produce,38.2,1.16,85.8,55.4,24,0,0.0
+DARK-19,Snacks & Beverages,100.7,2.25,148.4,283.2,22,1,2967.8
+DARK-19,Personal Care,169.8,0.94,546.7,199.7,48,0,0.0
+DARK-19,Staples,127.4,1.74,306.3,277.5,31,0,0.0
+DARK-20,Dairy & Eggs,189.8,2.24,48.1,530.7,18,1,8686.8
+DARK-20,Fresh Produce,157.7,1.6,490.3,314.5,24,0,0.0
+DARK-20,Snacks & Beverages,84.7,0.82,253.4,86.5,22,0,0.0
+DARK-20,Personal Care,121.6,0.81,282.3,123.4,48,0,0.0
+DARK-20,Staples,67.8,1.39,131.9,117.9,31,0,0.0
+DARK-21,Dairy & Eggs,43.7,1.88,142.2,102.7,18,0,0.0
+DARK-21,Fresh Produce,36.6,1.14,86.5,52.3,24,0,0.0
+DARK-21,Snacks & Beverages,148.3,1.65,155.8,305.0,22,1,3282.4
+DARK-21,Personal Care,141.7,1.09,317.0,193.9,48,0,0.0
+DARK-21,Staples,184.0,2.46,165.0,565.2,31,1,12406.2
+DARK-22,Dairy & Eggs,103.8,1.09,238.2,140.9,18,0,0.0
+DARK-22,Fresh Produce,141.0,1.61,116.3,283.2,24,1,4005.6
+DARK-22,Snacks & Beverages,130.2,1.2,208.2,194.6,22,0,0.0
+DARK-22,Personal Care,175.4,0.96,368.0,211.0,48,0,0.0
+DARK-22,Staples,65.6,1.7,130.7,139.6,31,1,275.9
+DARK-23,Dairy & Eggs,105.0,1.1,229.0,144.3,18,0,0.0
+DARK-23,Fresh Produce,179.1,2.29,264.4,513.0,24,1,5966.4
+DARK-23,Snacks & Beverages,112.3,2.41,413.7,338.9,22,0,0.0
+DARK-23,Personal Care,95.3,1.66,246.8,197.3,48,0,0.0
+DARK-23,Staples,89.0,1.7,155.7,189.6,31,1,1050.9
+DARK-24,Dairy & Eggs,55.3,1.32,70.9,91.5,18,1,370.8
+DARK-24,Fresh Produce,145.5,2.44,136.6,443.7,24,1,7370.4
+DARK-24,Snacks & Beverages,95.0,1.58,22.3,187.0,22,1,3623.4
+DARK-24,Personal Care,36.8,1.14,55.1,52.3,48,0,0.0
+DARK-24,Staples,173.7,1.84,384.1,399.4,31,1,474.3
